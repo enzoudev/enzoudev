@@ -37,7 +37,7 @@
 <h3 align="center">☁️ DevOps e Infraestrutura</h3>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,gcp,azure" alt="DevOps e Cloud: Docker, Google Cloud" />
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,gcp" alt="DevOps e Cloud: Docker, Google Cloud" />
 </p>
 
 <h3 align="center">🔧 Ferramentas e Versionamento</h3>
