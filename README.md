@@ -1,25 +1,25 @@
-<h3 align="center">Olá, eu sou Enzo Gabriel 👋</h3>
+## Hi, I'm Enzo Gabriel! 👋
 
-<p align="center">
-Desenvolvedor Full Stack e graduando em Ciência da Computação.<br/>
-Trabalho no dia a dia com TypeScript, React, Node e Python.
-</p>
+### 🧑‍💻 A little more about me...
 
 ```ts
 const enzo = {
-  cargo: "Desenvolvedor Full Stack",
-  formacao: "Ciência da Computação",
-  skills: {
-    frontend: ["JavaScript", "TypeScript", "React", "Next.js"],
-    backend: ["Node.js", "NestJS", "Python", "FastAPI", "Lua"],
-    bancoDeDados: ["MySQL", "PostgreSQL", "Supabase", "Prisma", "Redis"],
-    devops: ["Docker", "Kubernetes", "Google Cloud"],
-    ferramentas: ["Git", "GitHub"],
+  role: "Full Stack Developer",
+  education: "Computer Science",
+  code: ["TypeScript", "JavaScript", "Python", "Lua"],
+  technologies: {
+    frontEnd: ["React", "Next.js"],
+    backEnd: ["Node.js", "NestJS", "FastAPI"],
+    databases: ["MySQL", "PostgreSQL", "Supabase", "Redis"],
+    orm: ["Prisma"],
+    devOps: ["Docker 🐳", "Kubernetes", "Google Cloud"],
   },
+  askMeAbout: ["football", "music", "games", "tech", "open source"],
+  currentProject: "",
+  funFact: "It works on my machine. ¯\\_(ツ)_/¯",
 };
 ```
 
-<p align="center">
-<a href="https://www.linkedin.com/in/enzo-gabriel-2a51b021a/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /></a>
-<a href="mailto:enzonunesdev@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="E-mail" /></a>
-</p>
+### 🤝 Let's talk?
+
+***I love meeting new people**, so if you want to say hi, reach me on [LinkedIn](https://www.linkedin.com/in/enzo-gabriel-2a51b021a/) or send me an [email](mailto:enzonunesdev@gmail.com)!* 😄
