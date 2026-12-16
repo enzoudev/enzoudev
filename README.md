@@ -20,25 +20,19 @@ Nas horas vagas, contribuo com projetos open source.
 
 <h2 align="center">🛠️ Tecnologias</h2>
 
-<h3 align="center">Frontend</h3>
-<p align="center">
-<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs" alt="JavaScript, TypeScript, React e Next.js" />
-</p>
-
-<h3 align="center">Backend</h3>
-<p align="center">
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,python,fastapi,lua" alt="Node.js, NestJS, Python, FastAPI e Lua" />
-</p>
-
-<h3 align="center">Banco de dados e ORM</h3>
-<p align="center">
-<img src="https://skillicons.dev/icons?i=mysql,postgres,supabase,prisma,redis" alt="MySQL, PostgreSQL, Supabase, Prisma e Redis" />
-</p>
-
-<h3 align="center">DevOps e infraestrutura</h3>
-<p align="center">
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,gcp,git,github" alt="Docker, Kubernetes, Google Cloud, Git e GitHub" />
-</p>
+```ts
+const enzo = {
+  cargo: "Desenvolvedor Full Stack",
+  formacao: "Ciência da Computação",
+  skills: {
+    frontend: ["JavaScript", "TypeScript", "React", "Next.js"],
+    backend: ["Node.js", "NestJS", "Python", "FastAPI", "Lua"],
+    bancoDeDados: ["MySQL", "PostgreSQL", "Supabase", "Prisma", "Redis"],
+    devops: ["Docker", "Kubernetes", "Google Cloud"],
+    ferramentas: ["Git", "GitHub"],
+  },
+};
+```
 
 <h2 align="center">📫 Contato</h2>
 
