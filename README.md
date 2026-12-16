@@ -12,7 +12,7 @@ const enzo = {
     backEnd: ["Node.js", "NestJS", "FastAPI"],
     databases: ["MySQL", "PostgreSQL", "Supabase", "Redis"],
     orm: ["Prisma"],
-    devOps: ["Docker 🐳", "Kubernetes", "Google Cloud"],
+    devOps: ["Docker", "Kubernetes", "Google Cloud"],
   },
   askMeAbout: ["football", "music", "games", "tech", "open source"],
   currentProject: "",
