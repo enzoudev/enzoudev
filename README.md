@@ -1,6 +1,6 @@
-## Hi, I'm Enzo Gabriel! <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="Waving Hand" width="35" height="35" />
+## Hi, I'm Enzo Gabriel! <img src="https://media.giphy.com/media/XbZ1FZ4xtzDKE/giphy.gif" alt="Mario" width="40" />
 
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Man%20Technologist.png" alt="Technologist" width="30" height="30" /> A little more about me...
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Man%20Technologist.png" alt="Technologist" width="30" height="30" /> Who am I?
 
 ```ts
 const enzo = {
@@ -21,4 +21,4 @@ const enzo = {
 
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" alt="Handshake" width="30" height="30" /> Let's talk?
 
-***I love meeting new people**, so if you want to say hi, reach me on [LinkedIn](https://www.linkedin.com/in/enzo-gabriel-2a51b021a/) or send me an [email](mailto:enzonunesdev@gmail.com)!* <img src="https://media.giphy.com/media/XbZ1FZ4xtzDKE/giphy.gif" alt="Mario" width="30" />
+***I love meeting new people**, so if you want to say hi, reach me on [LinkedIn](https://www.linkedin.com/in/enzo-gabriel-2a51b021a/) or send me an [email](mailto:enzonunesdev@gmail.com)!* <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Smiling%20Face%20with%20Smiling%20Eyes.png" alt="Smiling Face" width="22" height="22" />
