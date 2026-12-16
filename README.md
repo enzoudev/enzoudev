@@ -1,24 +1,9 @@
-<h1 align="center">Olá, eu sou Enzo Gabriel 👋</h1>
+<h3 align="center">Olá, eu sou Enzo Gabriel 👋</h3>
 
 <p align="center">
-Desenvolvedor Full Stack · Graduando em Ciência da Computação
+Desenvolvedor Full Stack e graduando em Ciência da Computação.<br/>
+Trabalho no dia a dia com TypeScript, React, Node e Python.
 </p>
-
-<h2 align="center">🧑‍💻 Sobre mim</h2>
-
-<p align="center">
-Trabalho no dia a dia com TypeScript, React e Node, e uso Python quando faz sentido.<br/>
-Nas horas vagas, contribuo com projetos open source.
-</p>
-
-<h2 align="center">🌱 Contribuições open source</h2>
-
-<p align="center">
-<a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/679"><strong>ui-ux-pro-max-skill</strong></a>: correção de travamento ao salvar projetos com nomes longos (Python)<br/>
-<a href="https://github.com/kalmonv/node-sped-pdf/pull/6"><strong>node-sped-pdf</strong></a>: correção do quadro de pagamentos do DANFE (TypeScript)
-</p>
-
-<h2 align="center">🛠️ Tecnologias</h2>
 
 ```ts
 const enzo = {
@@ -33,8 +18,6 @@ const enzo = {
   },
 };
 ```
-
-<h2 align="center">📫 Contato</h2>
 
 <p align="center">
 <a href="https://www.linkedin.com/in/enzo-gabriel-2a51b021a/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /></a>
