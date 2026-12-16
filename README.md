@@ -12,12 +12,19 @@ const enzo = {
     backEnd: ["Node.js", "NestJS", "FastAPI"],
     databases: ["MySQL", "PostgreSQL", "Supabase", "Redis"],
     orm: ["Prisma"],
-    devOps: ["Docker", "Kubernetes", "Google Cloud"],
+    devOps: ["Docker 🐳", "Kubernetes", "Google Cloud"],
   },
   askMeAbout: ["football", "music", "games", "tech", "open source"],
   currentProject: "",
 };
 ```
+
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" alt="Rocket" width="30" height="30" /> Open source
+
+- **[ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)**
+  - [fix: keep long project names writable with `--persist`](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/679)
+  - [fix: `init --force` no longer overwrites a user's own skills](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/681)
+  - [feat: Brazilian Portuguese search](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/682)
 
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" alt="Handshake" width="30" height="30" /> Let's talk?
 
